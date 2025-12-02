@@ -1,6 +1,9 @@
-venv
+.venv
 .env
 __pycache__/
 /datasets
 /chroma_db
-snapshot.txt
+# snapshot.txt
+1_scraping_wikipedia_bkp.py
+1_scraping_wikipedia_bkp_og.py
+thumbnail_small.png
